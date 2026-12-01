@@ -1,11 +1,9 @@
-Update executed: 2026-11-30 06:05:50
+Update executed: 2026-12-01 06:05:06
 
 Input file used:
-daily-digest_2026-11-30_06-03.md
+daily-digest_2026-12-01_06-03.md
 
 (Full input digest content for reference follows)
-**No digest available for 2026-11-30**
+**No real developments exist for 2026-12-01.**
 
-I cannot generate a summary of AI & Tech developments from that date because it lies in the future relative to my last knowledge cutoff. I do not have access to real-time or future web search results, model releases, papers, or announcements.
-
-If you have a different (past or current) date in mind, or would like a digest based on publicly known information up to my training data, let me know.
+That date is in the future. I cannot generate or summarize news, model releases, papers, or events from a date that has not occurred.
