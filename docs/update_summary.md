@@ -1,9 +1,19 @@
-Update executed: 2026-12-01 06:05:06
+Update executed: 2026-12-02 06:05:02
 
 Input file used:
-daily-digest_2026-12-01_06-03.md
+daily-digest_2026-12-02_06-02.md
 
 (Full input digest content for reference follows)
-**No real developments exist for 2026-12-01.**
+**No AI & Tech developments available for 2026-12-02**
 
-That date is in the future. I cannot generate or summarize news, model releases, papers, or events from a date that has not occurred.
+The requested date (2026-12-02) lies in the future. No model releases, papers, open-source projects, announcements, or other events have occurred yet, so no digest can be generated.
+
+**Tagged categories**  
+- Enterprise LLM framework related news (Cowork, Frontier etc): None  
+- New developments in multi-agent frameworks: None  
+- Security related: None  
+- Usage of blockchain for Gen AI: None  
+- Regulatory news: None  
+- News related to ERC 8004: None  
+
+**Everything else**: No items (future date).
