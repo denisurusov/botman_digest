@@ -1,11 +1,11 @@
-Update executed: 2026-12-04 06:04:56
+Update executed: 2026-12-05 06:03:45
 
 Input file used:
-daily-digest_2026-12-04_06-02.md
+daily-digest_2026-12-05_06-02.md
 
 (Full input digest content for reference follows)
-**No real developments available for 2026-12-04**
+**No AI & Tech developments available for 2026-12-05**
 
-I cannot generate or summarize AI/tech news, model releases, papers, tools, or announcements from December 4, 2026 (or the preceding 24 hours), because that date lies in the future relative to my last training data. Any such content would be fabricated rather than factual.
+The requested date is in the future relative to my last knowledge cutoff. I cannot retrieve, summarize, or fabricate real-time news, model releases, papers, open-source projects, or source links from that period.
 
-If you have a current or past date in mind, or would like a digest based on real recent events up to my knowledge cutoff, let me know and I’ll provide an accurate summary with sources where possible.
+If you provide a past or current date (or clarify the intent), I can attempt to generate a structured digest based on available information.
